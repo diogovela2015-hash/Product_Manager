@@ -1,0 +1,105 @@
+:root {
+	font-family: Arial, sans-serif;
+	--color-wine: #642b38;
+	--color-wine-dark: #4e202c;
+	--color-cream: #fffaf5;
+}
+
+body {
+	min-height: 100vh;
+	min-width: 320px;
+	font-family: Arial, sans-serif;
+	background: var(--color-wine);
+	color: #352629;
+}
+
+.card {
+	border-radius: 12px;
+	background: var(--color-cream);
+	border: 0;
+	box-shadow: 0 10px 30px rgba(35, 12, 19, 0.18);
+}
+
+.login-page {
+	min-height: 100vh;
+	display: grid;
+	place-items: center;
+	padding: 24px;
+}
+
+.login-card {
+	width: min(100%, 420px);
+}
+
+.page-title {
+	font-family: Georgia, serif;
+	font-size: 30px;
+	text-align: center;
+	margin: 0;
+}
+
+.intro, .switch-mode {
+	color: #6c6562;
+	font-size: 14px;
+	text-align: center;
+}
+
+.switch-mode {
+	margin: 20px 0 0;
+}
+
+.switch-mode .btn-link {
+	font-size: inherit;
+	color: var(--color-wine);
+	font-weight: 600;
+}
+
+.form-label {
+	font-size: 14px;
+	font-weight: 600;
+}
+
+.form-control:focus, .form-select:focus {
+	border-color: #814452;
+	box-shadow: 0 0 0 0.2rem rgba(129, 68, 82, 0.15);
+}
+
+.button-primary {
+	--bs-btn-color: #fff;
+	--bs-btn-bg: var(--color-wine);
+	--bs-btn-border-color: var(--color-wine);
+	--bs-btn-hover-color: #fff;
+	--bs-btn-hover-bg: var(--color-wine-dark);
+	--bs-btn-hover-border-color: var(--color-wine-dark);
+	--bs-btn-active-color: #fff;
+	--bs-btn-active-bg: var(--color-wine-dark);
+	--bs-btn-active-border-color: var(--color-wine-dark);
+	--bs-btn-disabled-color: #fff;
+	--bs-btn-disabled-bg: var(--color-wine);
+	--bs-btn-disabled-border-color: var(--color-wine);
+	padding: 10px;
+}
+
+.navigation {
+	background: var(--color-cream);
+	padding: 12px 16px;
+	border-radius: 8px;
+	gap: 10px;
+}
+
+.navigation .navbar-brand {
+	color: var(--color-wine);
+	font-weight: 600;
+}
+
+.user-email {
+	overflow-wrap: anywhere;
+}
+
+.product-card {
+	max-width: 620px;
+}
+
+.alert {
+	font-size: 14px;
+}
